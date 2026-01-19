@@ -1,0 +1,149 @@
+/* Di dalam Sidebar.css */
+.sidebar-container {
+ width: 220px; /* ← diperkecil dari 260px */
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  padding: 16px; /* dikurangi */
+  display: flex;
+  flex-direction: column;
+}
+/* Hanya kartu putih di dalam sidebar yang punya background */
+.sidebar-card {
+  background: white;
+  border-radius: 15px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+/* Memastikan konten di dalam sidebar pas */
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto; /* Jika menu terlalu banyak, sidebar bisa di-scroll internal */
+  margin-top: 20px;
+}
+
+/* Hilangkan scrollbar di sidebar agar tetap cantik */
+.sidebar-nav::-webkit-scrollbar {
+  background-color: transparent;
+}
+
+.sidebar-header {
+  margin-bottom: 16px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px;
+}
+
+.logo-icon {
+  font-size: 18px;
+}
+
+.logo-text {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #2d3748;
+}
+
+.separator {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(226, 232, 240, 0) 0%, #e2e8f0 50%, rgba(226, 232, 240, 0) 100%);
+  margin: 10px 0;
+}
+
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.nav-section-title {
+  font-size: 10px;
+  font-weight: bold;
+  color: #2d3748;
+  margin: 16px 0 8px 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 4px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #a0aec0;
+}
+
+.nav-item.active {
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  color: #2d3748;
+}
+
+.icon-box {
+  width: 28px;
+  height: 28px;
+  background: white !important;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  color: #4fd1c5 !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.icon-box.active {
+  background: #4fd1c5 !important;
+  color: white !important;
+}
+
+.nav-label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Help Card di bagian bawah */
+.sidebar-help-card {
+  background: #4fd1c5;
+  border-radius: 16px;
+  padding: 14px;
+  color: white;
+  margin-top: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.help-icon-box {
+  background: rgba(255, 255, 255, 0.2);
+  width: 35px;
+  height: 35px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.sidebar-help-card h4 { font-size: 13px; }
+.sidebar-help-card p { font-size: 11px; opacity: 0.9; margin-bottom: 10px; }
+
+.btn-docs {
+  width: 100%;
+  background: white;
+  color: #2d3748;
+  border: none;
+  padding: 8px;
+  border-radius: 12px;
+  font-size: 9px;
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,249 @@
+.tables-container {
+  width: 100%;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.table-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.table-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 20px;
+}
+
+.sub-text {
+  font-size: 14px;
+  color: #a0aec0;
+}
+
+/* TABLE STYLING */
+.purity-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.purity-table th {
+  text-align: left;
+  font-size: 10px;
+  color: #a0aec0;
+  padding: 12px 15px;
+  border-bottom: 1px solid #edf2f7;
+  letter-spacing: 0.05em;
+}
+
+.purity-table td {
+  padding: 15px;
+  border-bottom: 1px solid #edf2f7;
+  vertical-align: middle;
+}
+
+/* AUTHOR COLUMN */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.user-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0;
+}
+
+.user-email {
+  font-size: 12px;
+  color: #718096;
+  margin: 0;
+}
+
+/* FUNCTION COLUMN */
+.func-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a5568;
+  margin: 0;
+}
+
+.func-dept {
+  font-size: 12px;
+  color: #718096;
+  margin: 0;
+}
+
+/* STATUS BADGE */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+}
+
+.status-badge.online {
+  background: #48bb78; 
+}
+
+.status-badge.offline {
+  background: #718096; 
+}
+
+.date-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.edit-btn {
+  background: none;
+  border: none;
+  color: #a0aec0;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.edit-btn:hover {
+  color: #2d3748;
+}
+
+.mt-4 { margin-top: 24px; }
+
+.tables-page-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.table-card {
+  background: white;
+  border-radius: 15px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.mt-24 { margin-top: 24px; }
+
+.table-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0;
+}
+
+.sub-header-text {
+  font-size: 14px;
+  color: #a0aec0;
+  margin-top: 4px;
+}
+
+.purity-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.purity-table th {
+  text-align: left;
+  font-size: 10px;
+  color: #a0aec0;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf2f7;
+  letter-spacing: 0.05em;
+}
+
+.purity-table td {
+  padding: 16px 0;
+  border-bottom: 1px solid #edf2f7;
+  vertical-align: middle;
+}
+
+.user-info { display: flex; align-items: center; gap: 12px; }
+.avatar-img { width: 40px; height: 40px; border-radius: 12px; }
+.user-name { font-size: 14px; font-weight: 700; color: #2d3748; margin: 0; }
+.user-email { font-size: 12px; color: #a0aec0; margin: 0; }
+
+.bold-text { font-size: 14px; font-weight: 700; color: #4a5568; margin: 0; }
+.sub-text { font-size: 12px; color: #a0aec0; margin: 0; }
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+}
+.status-badge.online { background: #48bb78; }
+.status-badge.offline { background: #cbd5e0; }
+
+.edit-link {
+  background: none;
+  border: none;
+  color: #a0aec0;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.project-info {
+  display: flex;
+  align-items: center;
+}
+
+.project-info img {
+  border-radius: 4px;
+}
+
+.mt-24 {
+  margin-top: 24px;
+}
+
+.text-success {
+  color: #38a169;
+}
+
+.project-info i { font-size: 18px; }
+
+.completion-container { width: 100px; }
+.completion-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: #4fd1c5;
+  display: block;
+  margin-bottom: 4px;
+}
+.progress-bar-bg {
+  height: 4px;
+  width: 100%;
+  background: #edf2f7;
+  border-radius: 10px;
+}
+.progress-bar-fill {
+  height: 100%;
+  background: #4fd1c5;
+  border-radius: 10px;
+}
+
+.menu-dot-btn {
+  background: none;
+  border: none;
+  color: #a0aec0;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

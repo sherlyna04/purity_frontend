@@ -1,0 +1,266 @@
+.billing-container {
+  padding: 10px;
+}
+
+.billing-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.upper-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+/* CREDIT CARD VISUAL */
+.credit-card-visual {
+  background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 200px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-number {
+  font-size: 20px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin: 20px 0;
+}
+
+.card-bottom {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.label { font-size: 10px; opacity: 0.7; display: block; }
+.value { font-size: 14px; font-weight: 700; }
+
+.mastercard-logo {
+  margin-left: auto;
+  display: flex;
+}
+
+.circle { width: 25px; height: 25px; border-radius: 50%; }
+.circle.red { background: rgba(255, 0, 0, 0.8); }
+.circle.orange { background: rgba(255, 165, 0, 0.8); margin-left: -10px; }
+
+/* MINI INFO CARDS */
+.mini-info-card {
+  text-align: center;
+  color: black;
+}
+
+.icon-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  color: white;
+  font-size: 20px;
+}
+
+.bg-teal { background-color: #4fd1c5; }
+
+.mini-info-card hr {
+  border: none;
+  border-top: 2px solid #edf2f7;
+  margin: 15px 0;
+}
+
+/* PAYMENT METHOD */
+.card-header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.btn-dark {
+  background: #2d3748;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.methods-flex {
+  display: flex;
+  gap: 20px;
+}
+
+.method-item {
+  flex: 1;
+  border: 1px solid #edf2f7;
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #a0aec0;
+}
+
+/* INVOICE CARD */
+.btn-outline-teal {
+  border: 1px solid #4fd1c5;
+  background: transparent;
+  color: #4fd1c5;
+  padding: 5px 15px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.invoice-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.inv-date { font-size: 14px; font-weight: 700; color: #2d3748; margin: 0; }
+.inv-id { font-size: 12px; color: #a0aec0; margin: 0; }
+.inv-amount { font-size: 14px; color: #a0aec0; font-weight: 600; margin-right: 15px; }
+
+.pdf-btn {
+  background: none;
+  border: none;
+  font-weight: 700;
+  color: #2d3748;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+
+.ms-auto { margin-left: auto; cursor: pointer; }
+
+.billing-lower-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* BILLING INFORMATION */
+.billing-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.billing-detail-item {
+  background: #f8f9fb;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.billing-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.client-name { font-size: 14px; font-weight: 700; color: #2d3748; }
+
+.action-btns button {
+  background: none;
+  border: none;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+.btn-delete { color: #e53e3e; }
+.btn-edit { color: #2d3748; }
+
+.client-details p {
+  font-size: 12px;
+  color: #a0aec0;
+  margin: 4px 0;
+}
+
+.client-details span { color: #718096; font-weight: 600; }
+
+/* TRANSACTIONS */
+.date-range { font-size: 12px; color: #a0aec0; font-weight: 600; }
+
+.group-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #a0aec0;
+  margin: 20px 0 15px;
+}
+
+.transaction-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.icon-circle {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  border: 1px solid;
+}
+
+.border-red { border-color: #feb2b2; color: #e53e3e; }
+.border-green { border-color: #9ae6b4; color: #38a169; }
+.border-gray { border-color: #cbd5e0; color: #2d3748; }
+
+.trans-title { font-size: 14px; font-weight: 700; color: #2d3748; margin: 0; }
+.trans-time { font-size: 12px; color: #a0aec0; margin: 0; }
+.trans-amount { margin-left: auto; font-size: 14px; font-weight: 700; }
+
+.text-red { color: #e53e3e; }
+.text-green { color: #38a169; }
+.text-gray.pending { color: #2d3748; }
+
+/* FOOTER */
+.billing-footer {
+  text-align: center;
+  padding: 40px 0 20px;
+  font-size: 12px;
+  color: #a0aec0;
+}
